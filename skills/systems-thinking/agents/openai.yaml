@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systems Thinking"
+  short_description: "Trace feedback loops and find leverage points"
+  default_prompt: "Use $systems-thinking to explain why this problem recurs and propose a measurable intervention."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Architect"
+  short_description: "Design, review and evolve software architecture"
+  default_prompt: "Use $software-architect to review this design, compare trade-offs and recommend a way to test the decision."
