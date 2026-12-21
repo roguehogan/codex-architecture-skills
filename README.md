@@ -1,6 +1,6 @@
 # Codex System Thinking & Architecture Skills
 
-Two Codex skills for deciding what needs to change in a system and how to test the decision. Use either skill on its own or combine them for a design review.
+Codex is a woefull poor software architect. This will help both non-software developer and pros alike create systems which will work at scale. Use either skill on its own or combine them for a design review.
 
 | Skill | Use it when | What to expect |
 | --- | --- | --- |
