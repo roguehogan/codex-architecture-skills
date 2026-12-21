@@ -1,4 +1,4 @@
-# Codex Architecture Skills
+# Codex System Thinking & Architecture Skills
 
 Two Codex skills for deciding what needs to change in a system and how to test the decision. Use either skill on its own or combine them for a design review.
 
