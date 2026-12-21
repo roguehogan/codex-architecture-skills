@@ -4,7 +4,7 @@ Codex is a woefull poor software architect. This will help both non-software dev
 
 | Skill | Use it when | What to expect |
 | --- | --- | --- |
-| [Systems Thinking](skills/systems-thinking/SKILL.md) | A problem keeps coming back, or a local improvement may move the bottleneck elsewhere. | A proposed explanation, competing causes, and a measurable way to test an intervention. |
+| [Systems Thinking](skills/systems-thinking/SKILL.md) | To help understanding in how interconnected elements collectively produce behaviour, outcomes and change over time.. | Understand interdependencies, systems evolution, design based on desired outcome |
 | [Software Architect](skills/software-architect/SKILL.md) | You need to design, build, review, or change a software system. | A recommendation grounded in constraints, trade-offs, failure scenarios, and verification. It can also produce [architecture decision records and C4 diagrams](skills/software-architect/references/architecture-artifacts.md). |
 
 ## Install in Codex
